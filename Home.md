@@ -51,7 +51,7 @@ php -S localhost:8020
 
 ---
 
-## Status (122 arquivos)
+## Status (4/122 arquivos)
 
 Arquivo | Status | Finalizado
 -- | -- | --
