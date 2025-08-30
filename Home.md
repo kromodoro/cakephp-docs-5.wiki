@@ -45,7 +45,6 @@ php -S localhost:8020
 
 ### Validação
 
-- Verificar em todos os idiomas os exemplos de código
 - Verificar a tradução com a versão oficial
 - Verificar a tradução com a versão 4.x
 
