@@ -56,4 +56,7 @@ php -S localhost:8020
 Arquivo | Status | Finalizado
 -- | -- | --
 pt/index | concluído | 27/08/2025
-pt/intro | em andamento | 
+pt/intro | concluído | 28/08/2025
+pt/intro/where-to-get-help | concluído | 29/08/2025
+pt/intro/conventions | concluído | 30/08/2025
+pt/intro/cakephp-folder-structure | em andamento | ..
