@@ -60,3 +60,7 @@ pt/tutorials-and-examples/cms/installation.rst | concluído | 30/08/2025
 pt/tutorials-and-examples/cms/database.rst | concluído | 30/08/2025
 pt/tutorials-and-examples/cms/articles-model.rst | concluído | 30/08/2025
 pt/tutorials-and-examples/cms/articles-controller.rst | concluído | 02/09/2025
+pt/appendices/5-0-migration-guide.rst | concluído | 02/09/2025
+pt/appendices/5-0-upgrade-guide.rst | concluído | 02/09/2025
+pt/appendices/migration-guides.rst | concluído | 02/09/2025
+pt/plugins.rst | concluído | 02/09/2025
