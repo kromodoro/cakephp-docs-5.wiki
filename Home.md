@@ -12,7 +12,7 @@
 > Build da imagem
 
 ```
-docker build -t cakephp/docs .
+docker build --no-cache -t cakephp/docs .
 ```
 
 > Atualização da documentação
