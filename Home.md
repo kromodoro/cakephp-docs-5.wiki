@@ -54,4 +54,8 @@ pt/index | concluído | 27/08/2025
 pt/intro | concluído | 28/08/2025
 pt/intro/where-to-get-help | concluído | 29/08/2025
 pt/intro/conventions | concluído | 30/08/2025
-pt/intro/cakephp-folder-structure | em andamento | ..
+pt/intro/cakephp-folder-structure | concluído | 30/08/2025
+pt/quickstart.rst | concluído | 30/08/2025
+pt/tutorials-and-examples/cms/installation.rst | concluído | 30/08/2025
+pt/tutorials-and-examples/cms/database.rst | concluído | 30/08/2025
+pt/tutorials-and-examples/cms/articles-model.rst | concluído | 30/08/2025
