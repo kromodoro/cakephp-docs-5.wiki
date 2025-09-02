@@ -46,15 +46,15 @@ php -S localhost:8020
 
 ---
 
-## Status (4/134 arquivos)
+## Status (14/134 arquivos)
 
 Arquivo | Status | Finalizado
 -- | -- | --
-pt/index | concluído | 27/08/2025
-pt/intro | concluído | 28/08/2025
-pt/intro/where-to-get-help | concluído | 29/08/2025
-pt/intro/conventions | concluído | 30/08/2025
-pt/intro/cakephp-folder-structure | concluído | 30/08/2025
+pt/index.rst | concluído | 27/08/2025
+pt/intro.rst | concluído | 28/08/2025
+pt/intro/where-to-get-help.rst | concluído | 29/08/2025
+pt/intro/conventions.rst | concluído | 30/08/2025
+pt/intro/cakephp-folder-structure.rst | concluído | 30/08/2025
 pt/quickstart.rst | concluído | 30/08/2025
 pt/tutorials-and-examples/cms/installation.rst | concluído | 30/08/2025
 pt/tutorials-and-examples/cms/database.rst | concluído | 30/08/2025
