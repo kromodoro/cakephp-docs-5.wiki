@@ -59,3 +59,4 @@ pt/quickstart.rst | concluído | 30/08/2025
 pt/tutorials-and-examples/cms/installation.rst | concluído | 30/08/2025
 pt/tutorials-and-examples/cms/database.rst | concluído | 30/08/2025
 pt/tutorials-and-examples/cms/articles-model.rst | concluído | 30/08/2025
+pt/tutorials-and-examples/cms/articles-controller.rst | concluído | 02/09/2025
