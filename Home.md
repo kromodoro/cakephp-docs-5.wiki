@@ -34,10 +34,6 @@ php -S localhost:8020
 > Padrão de commit
 
 ```
-[refact]: translated (pt/index) + cakephp and PHP versions
-
-# ou
-
 [refact]: translated (pt/controllers/components)
 ```
 
