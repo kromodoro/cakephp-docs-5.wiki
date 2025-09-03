@@ -69,3 +69,4 @@ pt/core-libraries/validation.rst | concluído | 03/09/2025
 pt/appendices/phpunit10.rst | concluído | 03/09/2025
 pt/appendices/5-2-migration-guide.rst | concluído | 03/09/2025
 pt/appendices/5-1-migration-guide.rst | concluído | 03/09/2025
+pt/release-policy.rst | concluído | 03/09/2025
