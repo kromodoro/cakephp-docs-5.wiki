@@ -64,3 +64,8 @@ pt/appendices/5-0-migration-guide.rst | concluído | 02/09/2025
 pt/appendices/5-0-upgrade-guide.rst | concluído | 02/09/2025
 pt/appendices/migration-guides.rst | concluído | 02/09/2025
 pt/plugins.rst | concluído | 02/09/2025
+pt/tutorials-and-examples.rst | concluído | 03/09/2025
+pt/core-libraries/validation.rst | concluído | 03/09/2025
+pt/appendices/phpunit10.rst | concluído | 03/09/2025
+pt/appendices/5-2-migration-guide.rst | concluído | 03/09/2025
+pt/appendices/5-1-migration-guide.rst | concluído | 03/09/2025
